@@ -1,0 +1,216 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #003366;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px;
+  display: block;
+  transition: color 0.3s;
+}
+
+.menu li a:hover {
+  color: #ffcc00;
+}
+
+/* Submenú nivel 1 */
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  min-width: 180px;
+  list-style: none;
+  border-radius: 5px;
+  
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.submenu li a {
+  color: #003366;
+  padding: 12px;
+}
+
+.submenu li a:hover {
+  background: #f0f0f0;
+  color: #ff9900;
+}
+
+/* Contenedor del submenú de segundo nive1 */
+.dropdown-sub {
+  position: relative;
+}
+
+/* Submenú nivel 2 */
+.submenu-sub {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background: #fff;
+  min-width: 180px;
+  list-style: none;
+  border-radius: 5px;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+}
+
+.submenu-sub li a {
+  color: #003366;
+  padding: 12px;
+}
+
+.submenu-sub li a:hover {
+  background: #f0f0f0;
+  color: #ff9900;
+}
+
+
+.dropdown:hover .submenu {
+  display: block;
+}
+
+.dropdown-sub:hover .submenu-sub {
+  display: block;
+}
+
+/* Banner */
+.banner {
+  background: url("https://images.unsplash.com/photo-1521791136064-7986c2920216") no-repeat center/cover;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.banner p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #ffcc00;
+  padding: 10px 20px;
+  color: #003366;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #e6b800;
+}
+
+/* Servicios */
+.servicios {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.servicios h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #003366;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: left;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 15px;
+}
+
+.card a {
+  color: #ffcc00;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #003366;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer-links {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #ffcc00;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+

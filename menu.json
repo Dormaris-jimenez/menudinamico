@@ -1,0 +1,42 @@
+[
+  {
+    "titulo": "Inicio",
+    "enlace": "#"
+  },
+  {
+    "titulo": "Personas",
+    "enlace": "#",
+    "submenus": [
+      { "titulo": "Cuentas", "enlace": "#cuenta" },
+      {
+        "titulo": "Préstamos",
+        "enlace": "#",
+        "submenus": [
+          { "titulo": "Préstamo Personal", "enlace": "#prestamos" },
+          { "titulo": "Préstamo Hipotecario", "enlace": "#prestamos" },
+          { "titulo": "Préstamo Vehicular", "enlace": "#prestamos" }
+        ]
+      },
+      { "titulo": "Tarjetas", "enlace": "#" }
+    ]
+  },
+  {
+    "titulo": "Empresas",
+    "enlace": "#",
+    "submenus": [
+      { "titulo": "Financiamiento", "enlace": "#" },
+      {
+        "titulo": "Servicios Corporativos",
+        "enlace": "#",
+        "submenus": [
+          { "titulo": "Nómina", "enlace": "#" },
+          { "titulo": "Pagos Masivos", "enlace": "#" },
+          { "titulo": "Inversiones", "enlace": "#" }
+        ]
+      },
+      { "titulo": "Banca Digital", "enlace": "#" }
+    ]
+  },
+  { "titulo": "Sucursales", "enlace": "#" },
+  { "titulo": "Contáctanos", "enlace": "#" }
+]
